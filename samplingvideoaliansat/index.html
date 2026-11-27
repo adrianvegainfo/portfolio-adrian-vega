@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>SAMPLING · Presentació per al SAT! · Adrián Vega</title>
+  <style>
+    :root { color-scheme: dark; font-family: Arial, sans-serif; --acid: #c7ff18; }
+    body { margin: 0; background: #080d0b; color: #fffdf3; }
+    main {
+      --inset: clamp(1.25rem, 4.5vw, 3rem);
+      width: min(960px, calc(100% - 2rem));
+      margin: clamp(1rem, 4vh, 3rem) auto;
+      outline: 1px solid #365144;
+      background: #0b1510;
+    }
+    .cover {
+      padding: var(--inset);
+      background: linear-gradient(90deg, #07100cec, #07100c8c 70%, #07100c70),
+                  url("datamosh-mylar.webp") center 42% / cover;
+      border-bottom: 2px solid var(--acid);
+    }
+    .cover h1 {
+      margin: .12em 0 .18em;
+      font: 700 clamp(2.3rem, 10vw, 5.6rem)/1.04 Arial, Helvetica, sans-serif;
+      color: #e7ffed;
+      text-shadow: 0 0 3px #fff, 0 0 12px #b0ffc4, 0 0 27px #5ced9b, 0 0 45px #248955;
+    }
+    .cover .subtitle { margin-bottom: 0; }
+    p { margin: 0 0 1rem; line-height: 1.45; }
+    .edition { margin-bottom: .45rem; color: var(--acid); font: 700 .8rem/1.4 "Courier New", monospace; }
+    video { width: 100%; aspect-ratio: 16 / 9; display: block; background: #000; }
+    .notes {
+      padding: clamp(1.25rem, 3vw, 2rem) var(--inset) var(--inset);
+      border-top: 2px solid var(--acid);
+      background: linear-gradient(110deg, #101f17f7, #08100dee), url("datamosh-mylar.webp") center bottom / cover;
+    }
+    .credits { max-width: 65ch; color: #d3ded7; font-size: .9rem; }
+    .download {
+      display: inline-flex;
+      align-items: center;
+      gap: .65rem;
+      margin-bottom: 1rem;
+      padding: .55rem .8rem;
+      border: 1px solid var(--acid);
+      color: var(--acid);
+      text-decoration: none;
+      font: 700 .83rem/1.4 "Courier New", monospace;
+    }
+    .download:hover { background: var(--acid); color: #0b1510; }
+    .details { border-top: 1px solid #405847; padding-top: .85rem; margin: 0 0 1.3rem; }
+    summary { width: fit-content; cursor: pointer; color: #e7ffed; font: 700 .82rem/1.45 "Courier New", monospace; }
+    .details ol { padding-left: 1.25rem; margin: .75rem 0 0; font-size: .9rem; line-height: 1.5; }
+    .details li + li { margin-top: .42rem; }
+    .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); border: 1px solid var(--acid); }
+    .links a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .75rem;
+      padding: .9rem 1rem;
+      background: #09120e;
+      color: var(--acid);
+      text-decoration: none;
+      font: 700 .83rem/1.4 "Courier New", monospace;
+      min-height: 1.6rem;
+    }
+    .links a + a { border-left: 1px solid var(--acid); }
+    .links a:hover { background: var(--acid); color: #0b1510; }
+    :focus-visible { outline: 2px solid #f0fff3; outline-offset: 3px; }
+    @media (max-width: 620px) {
+      .links { grid-template-columns: minmax(0, 1fr); }
+      .links a + a { border-left: 0; border-top: 1px solid var(--acid); }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="cover">
+      <p class="edition">ALIANSAT 2027–2028 · SAT! SANT ANDREU TEATRE</p>
+      <h1>SAMPLING</h1>
+      <p class="subtitle">La fricció d’un cos propi · Adrián Vega</p>
+    </header>
+    <video controls playsinline preload="metadata" poster="portada-teaser.jpg" aria-label="Presentació de SAMPLING per al SAT! amb subtítols en català">
+      <source src="sampling-aliansat-sat-amb-so.mp4" type="video/mp4">
+      <a href="sampling-aliansat-sat-amb-so.mp4">Obre el vídeo de presentació</a>
+    </video>
+    <footer class="notes">
+      <a class="download" href="sampling-aliansat-sat-amb-so.mp4" download="SAMPLING-ALIANSAT-SAT.mp4"><span aria-hidden="true">↓</span> Descarrega el vídeo (MP4)</a>
+      <p class="credits">Imatges i so originals del teaser de recerca de SAMPLING i de l’arxiu de mediació de Digital Bodies amb mòbils.</p>
+      <details class="details">
+        <summary>Descripció del vídeo</summary>
+        <ol>
+          <li><strong>La fricció d’un cos propi.</strong> Les projeccions envolten el mylar. A la sala d’assaig, Adrián alterna moviments a terra i moments de quietud.</li>
+          <li><strong>La fricció d’un cos aliè.</strong> Diversos mòbils formen un cercle a terra. Després, les pantalles ocupen els seients i respatllers d’un grup de cadires.</li>
+        </ol>
+      </details>
+      <nav class="links" aria-label="Dossiers de SAMPLING">
+        <a href="proposta-aliansat.pdf">Proposta artística per a ALIANSAT (PDF)<span aria-hidden="true">→</span></a>
+        <a href="https://www.adrianvega.art/projectsampling/ca.html">Dossier web general de SAMPLING<span aria-hidden="true">↗</span></a>
+      </nav>
+    </footer>
+  </main>
+</body>
+</html>
