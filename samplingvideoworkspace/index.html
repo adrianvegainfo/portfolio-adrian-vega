@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>SAMPLING · workspacebrussels · Adrián Vega</title>
+  <style>
+    :root { color-scheme: dark; font-family: Arial, sans-serif; --acid: #c7ff18; }
+    body { margin: 0; background: #080d0b; color: #fffdf3; }
+    main {
+      --inset: clamp(1.25rem, 4.5vw, 3rem);
+      width: min(960px, calc(100% - 2rem));
+      margin: clamp(1rem, 4vh, 3rem) auto;
+      outline: 1px solid #365144;
+      background: #0b1510;
+    }
+    .cover {
+      padding: var(--inset);
+      background: linear-gradient(90deg, #07100cec, #07100c8c 70%, #07100c70),
+                  url("datamosh-mylar.webp") center 42% / cover;
+      border-bottom: 2px solid var(--acid);
+    }
+    .cover h1 {
+      margin: .12em 0 .18em;
+      font: 700 clamp(2.3rem, 10vw, 5.6rem)/1.04 Arial, Helvetica, sans-serif;
+      color: #e7ffed;
+      text-shadow: 0 0 3px #fff, 0 0 12px #b0ffc4, 0 0 27px #5ced9b, 0 0 45px #248955;
+    }
+    .cover .subtitle { margin-bottom: 0; }
+    p { margin: 0 0 1rem; line-height: 1.45; }
+    .edition { margin-bottom: .45rem; color: var(--acid); font: 700 .8rem/1.4 "Courier New", monospace; }
+    video { width: 100%; aspect-ratio: 16 / 9; display: block; background: #000; }
+    .notes {
+      padding: clamp(1.25rem, 3vw, 2rem) var(--inset) var(--inset);
+      border-top: 2px solid var(--acid);
+      background: linear-gradient(110deg, #101f17f7, #08100dee), url("datamosh-mylar.webp") center bottom / cover;
+    }
+    .credits { max-width: 65ch; color: #d3ded7; font-size: .9rem; }
+    .download {
+      display: inline-flex;
+      align-items: center;
+      gap: .65rem;
+      margin-bottom: 1rem;
+      padding: .55rem .8rem;
+      border: 1px solid var(--acid);
+      color: var(--acid);
+      text-decoration: none;
+      font: 700 .83rem/1.4 "Courier New", monospace;
+    }
+    .download:hover { background: var(--acid); color: #0b1510; }
+    .details { border-top: 1px solid #405847; padding-top: .85rem; margin: 0 0 1.3rem; }
+    summary { width: fit-content; cursor: pointer; color: #e7ffed; font: 700 .82rem/1.45 "Courier New", monospace; }
+    .details ol { padding-left: 1.25rem; margin: .75rem 0 0; font-size: .9rem; line-height: 1.5; }
+    .details li + li { margin-top: .42rem; }
+    .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); border: 1px solid var(--acid); }
+    .links a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .75rem;
+      padding: .9rem 1rem;
+      background: #09120e;
+      color: var(--acid);
+      text-decoration: none;
+      font: 700 .83rem/1.4 "Courier New", monospace;
+      min-height: 1.6rem;
+    }
+    .links a + a { border-left: 1px solid var(--acid); }
+    .links a:hover { background: var(--acid); color: #0b1510; }
+    :focus-visible { outline: 2px solid #f0fff3; outline-offset: 3px; }
+    @media (max-width: 620px) {
+      .links { grid-template-columns: minmax(0, 1fr); }
+      .links a + a { border-left: 0; border-top: 1px solid var(--acid); }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="cover">
+      <p class="edition">WORKSPACEBRUSSELS · STUDIO RESIDENCY 2027</p>
+      <h1>SAMPLING</h1>
+      <p class="subtitle">The friction of a body of one’s own · Adrián Vega</p>
+    </header>
+    <video controls playsinline preload="metadata" poster="poster.jpg" aria-label="SAMPLING residency proposal for workspacebrussels, with English captions">
+      <source src="sampling-workspace-en.mp4?v=20261201" type="video/mp4">
+      <a href="sampling-workspace-en.mp4">Open the video</a>
+    </video>
+    <footer class="notes">
+      <a class="download" href="sampling-workspace-en.mp4" download="SAMPLING-Workspace-EN.mp4">Download video (MP4)</a>
+      <p class="credits">Research proposal · 1:57 · English captions.<br>Original images and sound from SAMPLING’s research teaser and earlier Digital Bodies workshops with mobile phones. Workshop footage documents previous practice.</p>
+      <nav class="links" aria-label="SAMPLING documentation">
+        <a href="https://www.adrianvega.art/projectsampling/en.html">Explore the SAMPLING project</a>
+      </nav>
+    </footer>
+  </main>
+</body>
+</html>
